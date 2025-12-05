@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Light Mode */
+body.light {
+  background-color: #ffffff;
+  color: #111827;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode */
+body.dark {
+  background-color: #0f172a;
+  color: #f3f4f6;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Base body transition */
+body {
+  @import "tailwindcss";
+
+  /* Light Mode */
+  html.light {
+    background-color: #ffffff;
+    color: #111827;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Dark Mode */
+  html.dark {
+    background-color: #0f172a;
+    color: #f3f4f6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Base transition */
+  html {
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  transition: background-color 0.3s ease,
+  color 0.3s ease;
+}
